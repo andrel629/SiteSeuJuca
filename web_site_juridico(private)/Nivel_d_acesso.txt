@@ -1,0 +1,60 @@
+//1
+    client( nivel baixo)
+        //-----------Não faz sentido--------------------//
+
+    funcionario( nivel intermediario)
+        //cria e remove clients( apenas o acesso)------------FEITO(24/2)a(27/2) 
+            //cria ------------------------------------------FEITO
+            //remover----------------------------------------FEITO 
+            //atualizar dados--------------------------------FEITO
+            //pesquisar espeifico ---------------------------FEITO
+
+        //pesquisa processos---------------------------------FEITO
+
+        //acesso a todos os process dos clients**(27/02)
+            //e notas do adv
+        //alerta de movimentações *****Cancelado por insegurança do DATAJUD********(27/02)
+            (agenda difital)
+            
+        //acesso a todos os clients **(24/02/2024) ----------FEITO
+            //contato e dados -------------------------------FEITO
+
+        
+
+//3
+    adv/progamador ( nivel maximo)
+        //cria e remove clients( apenas o acesso)----------------FEITO
+        //adm os funcionarios
+            //cria e remove
+            //delega ações especificas
+        //acesso a todos os process
+            //UPLOAD de arquivos pdf anexos
+        //acesso a todos os clients--------------------------------FEITO
+            //contato e dados 
+        //alerta de movimentações*****Cancelado por insegurança do DATAJUD**********
+            (agenda difital)
+
+
+----> roteiro de criação  <----
+
+index
+-------->pagina inicial     //muito importante uma boa estetica
+           \\site de ref#   (https://www.ruysam.adv.br/)
+           \\ site de ref# (https://tassiogoncalves.adv.br/)
+
+            \\pagina de apresentação    
+            \\email call       \\meios de contato
+            \\localização   ---------------- no rodape
+
+funcionarios
+            \\procura processos     \\por numero unico 
+            \\procura clientes       \\nome     \\n processo
+            \\lista de clients 
+            \\notas e lembretes
+
+advogado
+            \\procura processos     \\por numero unico 
+            \\procura clientes       \\nome     \\n processo
+            \\lista de clients 
+            \\notas e lembretes
+            \\criação e remoção de funcionarios(adm de acesso)

@@ -1,0 +1,577 @@
+@font-face {
+    font-family: "Playfair";
+    src: url(./fonts/PlayfairDisplay-VariableFont_wght.ttf);
+}
+/***************animação********************************************************/
+@keyframes aparecendo{
+    0%{ 
+        opacity: 0;
+        filter: blur(100px);
+        
+    }
+    100%{ 
+        opacity: 1;
+    
+    }
+}
+/**************************************************************/
+
+
+/***********************animacao auxiliares****************************************/
+
+
+.Op0{
+    opacity: 0;
+    filter: blur(100px);
+}
+
+/****************animacoes class**********************************************/
+    .ap1d1{
+        animation: aparecendo 1s ease-in-out  ;
+        
+    }
+    
+   
+    .ap2d1{
+        animation: aparecendo 2s ease-in-out  ;
+    }
+   
+    .ap3d1{
+        animation: aparecendo 3s ease-in-out  ;
+    }
+
+
+
+/******************************************************************************/
+*{
+
+    margin: 0px;
+    padding: 0px;
+    
+
+}
+
+section{
+    padding: 0px 0px;
+    z-index: 1;
+    background-color: #fff;
+}
+
+body,html{
+    
+    height: 120svh;
+    width: 100%;
+    
+    color: #ccc;
+    
+}
+
+#camada-gradient{
+    z-index: 0;
+}
+
+.corpoA{
+   background-color: transparent;
+  
+}
+
+.cadastro-client{
+    
+    background-color:#f2f5f7;
+    border-left: 1px solid #535353;
+    
+    border-radius: 25px 25px 25px 25px;
+
+}
+#criação{
+    margin: 50px 0px;
+    padding: 30px 30px;
+    color: #535353;
+
+    border: 1px solid #535353;
+    border-radius: 25px;
+    box-shadow: 1px 1px 10px #535353;
+
+    background-color:#fff;
+
+}
+.apoio{
+    border-radius: 0px 25px 25px 0px;
+    border-right: 1px solid #535353;
+    box-shadow: 5px 0px 5px #535353;
+    z-index: 2;
+}
+
+.consultas {
+    border: 1px solid red;
+
+}
+.bloco-de-pesquisa{
+    height: 30%;
+    background-color: #535353;
+    
+
+    border-radius: 0px 25px 0px 0px;
+
+}
+.bloco-de-consultas{
+    height: 70%;
+
+   
+}
+
+
+/* (xs) Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) { 
+ 
+ 
+   
+    
+   
+    
+    #camada-gradiend{
+        height: 150hv;
+        
+       background-image: url(./img/vista-de-martelo-3d-para-o-dia-do-advogado.jpg);
+       background-color: #3e3986a4;
+       background-blend-mode:overlay;
+
+       background-attachment: fixed;
+        background-size: 100vh 120vh;
+        background-repeat: no-repeat;
+    
+    }
+    
+
+    #logo {
+        
+        height: 400px;
+        width: 130%;
+        
+        
+        
+        
+        
+    }
+    /**********navibar****************************/
+    .mensuspenso {
+       background:linear-gradient(to bottom, rgba(18, 18, 190, 0.5),transparent)
+                    
+    }
+    /*****************************************/
+    .fa-scale-balanced{
+        color: rgb(214, 126, 43)
+    }
+    
+    #btnA {
+        color: rgb(214, 126, 43);
+        border:1px solid rgb(214, 126, 43);
+        padding: 10px 10px;
+        opacity: 0.8;
+        
+    }
+    button:hover#btnA{
+    
+        color: rgb(214, 126, 43);
+        border:1px solid rgb(214, 126, 43);
+        box-shadow: -1px -1px 30px rgb(247, 128, 17);
+        padding: 10px 10px;
+        opacity: 1;
+    }
+    .titulo{
+        text-align: center;
+        font-size: 2em;
+        margin: 10px 0px;
+        font-weight: bolder;
+    }
+    .subtitulo {
+        text-align: center;
+        font-size: 1.3em;
+        margin: 10px 0px;
+        
+    } #btnzap {
+       
+        
+       
+        border-radius: 10px;
+        color: #fff;
+        background-color: #075E54;
+        border: 5px solid #fff;
+        box-shadow: 0px 0px 5px 5px #075E54;
+        
+    }
+    button:hover#btnzap  {
+        
+        
+        
+        font-weight: 800;
+        border-radius: 10px;
+        color: #fff;
+        background-color: #25D366;
+        box-shadow: 0px 0px 35px 5px #25D366;
+        transition: 100ms;
+    }
+    
+    
+    /**************fim do header************************************/
+ 
+}
+
+/* (sm) Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) and (max-width: 767.98px) { 
+/*******************************************************************/
+
+
+
+
+
+
+
+body{
+    height: 100vh;
+    color: #fff;
+    
+}
+
+
+    
+   
+    
+   
+    
+    #camada-gradiend{
+        height: 150hv;
+        
+       background-image: url(./img/vista-de-martelo-3d-para-o-dia-do-advogado.jpg);
+       background-color: #3e3986a4;
+       background-blend-mode:overlay;
+
+       background-attachment: fixed;
+        background-size: 150vh 120vh;
+        background-repeat: no-repeat;
+    
+    }
+    #logo {
+        
+        height: 550px;
+        width: 350px;
+        margin-right: 50px;
+        
+        
+    }
+    .navbar {
+       background: linear-gradient(to top, rgba(255, 1, 1, 0.0),rgb(28, 63, 161));
+       
+    
+    }
+    
+    .fa-scale-balanced{
+        color: rgb(214, 126, 43)
+    }
+    
+    #btnA {
+        color: rgb(214, 126, 43);
+        border:1px solid rgb(214, 126, 43);
+        padding: 10px 10px;
+        opacity: 0.8;
+        
+    }
+    button:hover#btnA{
+    
+        color: rgb(214, 126, 43);
+        border:1px solid rgb(214, 126, 43);
+        box-shadow: -1px -1px 30px rgb(247, 128, 17);
+        padding: 10px 10px;
+        opacity: 1;
+    }
+
+    .titulo{
+        text-align: center;
+        font-size: 3em;
+       
+        margin: 10px 0px;
+        font-weight: bolder;
+    }
+    .subtitulo {
+        text-align: center;
+        font-size: 1.3em;
+        margin: 10px 0px;
+        
+    } 
+    
+    
+    /**************fim do header************************************/
+   
+    
+ }
+
+/* (md) Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) and (max-width: 991.98px) { 
+    /*******************animaçoes especificas*************************************************/
+
+
+/*******************************************************************/
+    body{
+        height: 100vh;
+        color: #fff;
+        
+    }
+    
+    
+        
+       
+        
+       
+        
+        #camada-gradiend{
+            height: 150hv;
+            
+           background-image: url(./img/vista-de-martelo-3d-para-o-dia-do-advogado.jpg);
+           background-color: #3e3986a4;
+           background-blend-mode:overlay;
+    
+           background-attachment: fixed;
+            background-size: 150vh 120vh;
+            background-repeat: no-repeat;
+        
+        }
+        #logo {
+            
+            height: 650px;
+            width: 450px;
+            margin-left: 50px;
+            
+            
+        }
+        .navbar {
+           background: linear-gradient(to top, rgba(255, 1, 1, 0.0),rgb(28, 63, 161));
+          
+        
+        }
+        
+        .fa-scale-balanced{
+            color: rgb(214, 126, 43)
+        }
+        
+        #btnA {
+            color: rgb(214, 126, 43);
+            border:1px solid rgb(214, 126, 43);
+            padding: 10px 10px;
+            opacity: 0.8;
+            
+        }
+        button:hover#btnA{
+        
+            color: rgb(214, 126, 43);
+            border:1px solid rgb(214, 126, 43);
+            box-shadow: -1px -1px 30px rgb(247, 128, 17);
+            padding: 10px 10px;
+            opacity: 1;
+        }
+    
+        .titulo{
+            text-align: center;
+            font-size: 3.5em;
+           
+            margin: 10px 0px;
+            font-weight: bolder;
+        }
+        .subtitulo {
+            text-align: center;
+            font-size: 1.7em;
+            margin: 10px 0px;
+            
+        }
+
+      
+        
+        
+        /**************fim do header************************************/
+       
+       
+ }
+
+/* (lg) Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) and (max-width: 1199.98px) { 
+    
+   
+
+    
+    
+    body{
+        height: 100vh;
+        color: #fff;
+        
+    }
+    
+    
+        
+       
+        
+       
+        
+        #camada-gradiend{
+            height: 150hv;
+            
+           background-image: url(./img/vista-de-martelo-3d-para-o-dia-do-advogado.jpg);
+           background-color: #3e3986a4;
+           background-blend-mode:overlay;
+    
+           background-attachment: fixed;
+            background-size: 150vh 120vh;
+            background-repeat: no-repeat;
+            padding-bottom: 300px;
+
+        }
+        #logo {
+            
+            height: 650px;
+            width: 450px;
+            margin-left: 50px;
+            
+            
+        }
+        .navbar {
+           background: linear-gradient(to top, rgba(255, 1, 1, 0.0),rgb(28, 63, 161));
+          
+        
+        }
+        
+        .fa-scale-balanced{
+            color: rgb(214, 126, 43)
+        }
+        
+        #btnA {
+            color: rgb(214, 126, 43);
+            border:1px solid rgb(214, 126, 43);
+            padding: 10px 10px;
+            opacity: 0.8;
+            
+        }
+        button:hover#btnA{
+        
+            color: rgb(214, 126, 43);
+            border:1px solid rgb(214, 126, 43);
+            box-shadow: -1px -1px 30px rgb(247, 128, 17);
+            padding: 10px 10px;
+            opacity: 1;
+        }
+    
+        .titulo{
+            text-align: center;
+            font-size: 3.5em;
+           
+            margin: 10px 0px;
+            font-weight: bolder;
+        }
+        .subtitulo {
+            text-align: center;
+            font-size: 1.7em;
+            margin: 10px 0px;
+            
+        }
+
+        
+        
+        /**************fim do header************************************/
+       
+        
+ }
+
+ 
+
+/*(xl) Extra large devices (large desktops, 1200px and up)*/
+@media (min-width: 1200px) {
+   
+    
+    body{
+        height: 100vh;
+        color: #fff;
+        
+    }
+    
+    
+        
+       
+        
+       
+        
+        #camada-gradiend{
+            height: 150hv;
+            
+           background-image: url(./img/vista-de-martelo-3d-para-o-dia-do-advogado.jpg);
+           background-color: #3e3986a4;
+           background-blend-mode:overlay;
+    
+           background-attachment: fixed;
+            background-size: 300vh 120vh;
+            background-repeat: no-repeat;
+            padding-bottom: 300px;
+
+        }
+        #logo {
+            
+            height: 580px;
+            width: 450px;
+            margin-left: 50px;
+            
+            
+        }
+        .navbar {
+           background: linear-gradient(to top, rgba(255, 1, 1, 0.0),rgb(28, 63, 161));
+          
+        
+        }
+        
+        .fa-scale-balanced{
+            color: rgb(214, 126, 43)
+        }
+        
+        #btnA {
+            color: rgb(214, 126, 43);
+            border:1px solid rgb(214, 126, 43);
+            padding: 10px 10px;
+            opacity: 0.8;
+            
+        }
+        button:hover#btnA{
+        
+            color: rgb(214, 126, 43);
+            border:1px solid rgb(214, 126, 43);
+            box-shadow: -1px -1px 30px rgb(247, 128, 17);
+            padding: 10px 10px;
+            opacity: 1;
+        }
+    
+        .titulo{
+            text-align: center;
+            font-size: 3.5em;
+           
+            margin: 10px 0px;
+            font-weight: bolder;
+        }
+        .subtitulo {
+            text-align: center;
+            font-size: 1.7em;
+            margin: 10px 0px;
+            
+        }
+
+       
+        
+        /**************fim do header************************************/
+       
+       
+ }
+    
+
+
+
+
+
+
+
+h1, h2 ,h4{
+    font-family:Playfair;
+}
+

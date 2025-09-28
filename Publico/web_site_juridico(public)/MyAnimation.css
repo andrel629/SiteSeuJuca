@@ -1,0 +1,111 @@
+/*animações*/
+@keyframes capa {
+    from{
+        position: relative;
+        top:0;
+        left: -800px;
+    }
+    
+    to{
+        position: relative;
+    top:0;
+    left: -50px;
+
+    }
+
+}
+
+
+
+
+@keyframes SobreNos { 
+    
+    from{   
+
+        color: rgba(199, 167, 78,0);
+        border-bottom: 1px solid rgb(199, 167, 78);
+    }
+
+    
+
+to{
+    
+        color: rgba(199, 167, 78,1);
+        border-bottom: 1px solid rgb(199, 167, 78);
+    
+    }
+}
+    
+
+@keyframes SobreNos-p {
+    from{   
+
+        position: relative;
+        top: 0;
+        left: 1500px;
+    }
+
+    
+
+to{
+    
+    position: relative;
+    top: 0;
+    left: 0px;
+    
+    }
+}
+
+
+
+
+
+#capa{
+    position: relative;
+    top:0;
+    left: -50px;
+    padding-left: 30px;
+    margin-left: 0;
+    background-color: rgba(250, 235, 215, 0.301);
+
+    animation-name: capa;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+
+}
+
+#SobreNos h1{
+    color: rgb(199, 167, 78);
+    border-bottom: 1px solid rgb(199, 167, 78);
+    animation-name: SobreNos ;
+    animation-duration: 5s;
+
+}
+
+#SobreNos p{
+    color: black;
+    animation-name: SobreNos-p ;
+    animation-duration: 5s;
+}
+#SobreNos2{
+    
+    animation-name: SobreNos-p ;
+    animation-duration: 5s;
+}
+
+
+
+/*.corpo-a h1{
+    text-align: center;
+    color: rgb(199, 167, 78);
+    text-shadow: 1px 1px 50px white;
+    border-bottom: 1px solid rgb(199, 167, 78);
+    font-weight: 500;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.corpo-a p{
+    text-align: center;
+    text-shadow: 1px 1px 50px white;
+    font-weight: 400;
+    margin-top: 20px;
+}*/

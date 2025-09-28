@@ -1,0 +1,21 @@
+
+
+body{
+    overflow-x: hidden;
+}
+
+#capa {
+    background-color: azure;
+   
+    
+
+}
+
+.my_map{
+    height: 1000px;
+}
+
+.imagem_capa{
+    height: 10%;
+
+}
